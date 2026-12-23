@@ -4,7 +4,7 @@
 
 IT Team Lead with 6+ years running enterprise Windows infrastructure for 3,000+ users across on-premises and
 hybrid environments. I build hands-on labs to go deeper into automation, identity and cloud - and document
-them here. Currently pursuing a B.Sc. in Information Systems.
+them here. Currently pursuing a B.Sc. in Information Systems and studying for **AZ-104** (Azure Administrator).
 
 ---
 
@@ -35,8 +35,8 @@ them here. Currently pursuing a B.Sc. in Information Systems.
 
 | Project | What it shows |
 |---|---|
-| [**powershell-fleet-automation**](https://github.com/ofektko/powershell-fleet-automation) | Parallel WinRM remoting, dynamic OU discovery, health audits and service remediation across a Windows fleet |
-| [**ad-hyperv-enterprise-lab**](https://github.com/ofektko/ad-hyperv-enterprise-lab) | AD DS, DNS/DHCP, OU design, GPO software deployment, user lifecycle automation, Veeam backup, MDT deployment |
+| [**powershell-fleet-automation**](https://github.com/ofektko/powershell-fleet-automation) | Parallel WinRM remoting, dynamic OU discovery, health audits and service remediation across Windows servers |
+| [**ad-hyperv-enterprise-lab**](https://github.com/ofektko/ad-hyperv-enterprise-lab) | AD DS, DNS/DHCP, OU design, GPO software deployment, user lifecycle automation, Veeam backup, PXE/MDT deployment with a root-cause case study |
 | [**entra-id-governance-lab**](https://github.com/ofektko/entra-id-governance-lab) | Hybrid identity with Entra Connect (password hash sync), Conditional Access enforcing MFA, OAuth 2.0 app registration, least-privilege roles |
 | [**aws-terraform-web-infra**](https://github.com/ofektko/aws-terraform-web-infra) | VPC across 2 AZs, ALB with health checks, EC2 bootstrapped into a Docker/Nginx host - all in Terraform |
 
