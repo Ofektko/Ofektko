@@ -1,46 +1,35 @@
-# Hi, I'm Ofek Cohen
+# Ofek Cohen
 
-**System Administrator | Windows Infrastructure & Endpoint Management**
+**IT Team Lead · Windows infrastructure, identity and endpoint management**
 
-IT Team Lead with 6+ years running enterprise Windows infrastructure for 3,000+ users across on-premises and
-hybrid environments. I build hands-on labs to go deeper into automation, identity and cloud - and document
-them here. Currently pursuing a B.Sc. in Information Systems and studying for **AZ-104** (Azure Administrator).
+I have run enterprise Windows infrastructure for 6+ years, for 3,000+ users, on-premises and hybrid.
+I also build the tools an IT team needs, test them, and write down what went wrong on the way.
 
----
-
-### Tech stack
-
-**Identity & Directory**
-![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?logo=microsoft&logoColor=white)
-![Entra ID](https://img.shields.io/badge/Entra_ID-0078D4?logo=microsoftazure&logoColor=white)
-![Group Policy](https://img.shields.io/badge/Group_Policy-0078D4?logo=windows&logoColor=white)
-
-**Servers & Endpoints**
-![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?logo=windows&logoColor=white)
-![Hyper-V](https://img.shields.io/badge/Hyper--V-0078D6?logo=windows&logoColor=white)
-![Intune](https://img.shields.io/badge/Intune-0078D4?logo=microsoft&logoColor=white)
-![SCCM](https://img.shields.io/badge/SCCM%2FMDT-0078D4?logo=microsoft&logoColor=white)
-![Veeam](https://img.shields.io/badge/Veeam-00B336?logo=veeam&logoColor=white)
-
-**Automation & Cloud**
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?logo=terraform&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+[LinkedIn](https://www.linkedin.com/in/ofek-cohen-5b572424a/) · [Email](mailto:ofekc2015@gmail.com) · Israel
 
 ---
 
-### Featured projects
+### Featured: a help desk where no request disappears
 
-| Project | What it shows |
-|---|---|
-| [**powershell-fleet-automation**](https://github.com/ofektko/powershell-fleet-automation) | Parallel WinRM remoting, dynamic OU discovery, health audits and service remediation across Windows servers |
-| [**ad-hyperv-enterprise-lab**](https://github.com/ofektko/ad-hyperv-enterprise-lab) | AD DS, DNS/DHCP, OU design, GPO software deployment, user lifecycle automation, Veeam backup, PXE/MDT deployment with a root-cause case study |
-| [**entra-id-governance-lab**](https://github.com/ofektko/entra-id-governance-lab) | Hybrid identity with Entra Connect (password hash sync), Conditional Access enforcing MFA, OAuth 2.0 app registration, least-privilege roles |
-| [**aws-terraform-web-infra**](https://github.com/ofektko/aws-terraform-web-infra) | VPC across 2 AZs, ALB with health checks, EC2 bootstrapped into a Docker/Nginx host - all in Terraform |
+[![Report, route, follow: the three steps of the help desk](https://raw.githubusercontent.com/Ofektko/it-ticketing-system/main/docs/screenshots/hero.png)](https://github.com/Ofektko/it-ticketing-system)
 
----
+**[it-ticketing-system](https://github.com/Ofektko/it-ticketing-system)** replaces a Google Form and a spreadsheet.
+Employees report a problem without logging in, it reaches the right team by itself, and they follow it on a live page until it is fixed.
+Next.js, PostgreSQL with row-level security, 33 unit and 27 browser tests, and security scanners on every push.
 
-### Contact
-[![Email](https://img.shields.io/badge/Email-ofekc2015%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:ofekc2015@gmail.com)
+### Infrastructure labs
+
+| Lab | The problem | What came out of it |
+|---|---|---|
+| [**ad-hyperv-enterprise-lab**](https://github.com/Ofektko/ad-hyperv-enterprise-lab) | Blank UEFI machines would not install Windows from the network | Three separate faults found and fixed: **0 of 6 network boots before, 6 of 6 after**. [Case study](https://github.com/Ofektko/ad-hyperv-enterprise-lab/blob/main/docs/mdt-pxe-uefi-troubleshooting.md) |
+| [**powershell-fleet-automation**](https://github.com/Ofektko/powershell-fleet-automation) | Checking Windows servers one by one | One command audits every server in the Active Directory OU in parallel. Fixes run separately, with a dry-run mode |
+| [**entra-id-governance-lab**](https://github.com/Ofektko/entra-id-governance-lab) | On-premises accounts that also need safe cloud access | Hybrid identity with Entra Connect, MFA through Conditional Access, least-privilege roles |
+| [**aws-terraform-web-infra**](https://github.com/Ofektko/aws-terraform-web-infra) | A web server built by hand cannot be rebuilt | Network, load balancer and server from one `terraform apply` |
+
+### Working with
+
+Active Directory · Entra ID · Group Policy · Windows Server · Hyper-V · Intune · SCCM/MDT · Veeam · PowerShell · Bash · Terraform · AWS · Docker
+
+### Now
+
+B.Sc. in Information Systems · studying for **AZ-104** (Azure Administrator)
