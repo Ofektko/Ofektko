@@ -15,7 +15,7 @@ I also build the tools an IT team needs, test them, and write down what went wro
 
 **[it-ticketing-system](https://github.com/Ofektko/it-ticketing-system)** replaces a Google Form and a spreadsheet.
 Employees report a problem without logging in, it reaches the right team by itself, and they follow it on a live page until it is fixed.
-Next.js, PostgreSQL with row-level security, 33 unit and 27 browser tests, and security scanners on every push.
+Next.js, PostgreSQL with row-level security, 33 unit and 34 browser tests, and security scanners on every push.
 
 ### Infrastructure labs
 
