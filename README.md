@@ -2,9 +2,6 @@
 
 **IT Team Lead · Windows infrastructure, identity and endpoint management**
 
-I have run enterprise Windows infrastructure for 6+ years, for 3,000+ users, on-premises and hybrid.
-I also build the tools an IT team needs, test them, and write down what went wrong on the way.
-
 [LinkedIn](https://www.linkedin.com/in/ofek-cohen-5b572424a/) · [Email](mailto:ofekc2015@gmail.com) · Israel
 
 ---
